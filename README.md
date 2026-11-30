@@ -1,3 +1,7 @@
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4523c3a4901143529acb6be875096709"}'></script>
+<!-- End Cloudflare Web Analytics -->
+
 # 九江 K12 教材目录
 
 按九江 K12 学段建立的一级目录：
